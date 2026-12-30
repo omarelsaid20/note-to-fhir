@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-6",
+  "note": "Sore throat since yesterday. Rapid strep test positive. Urine pregnancy test negative.\nCRP <5 mg/L. Troponin T < 0.014 ng/mL. eGFR >60 mL/min.",
+  "facts": {
+    "conditions": [
+      {
+        "quote": "Sore throat since yesterday",
+        "name": "Sore throat",
+        "assertion": "present",
+        "clinicalStatus": null
+      }
+    ],
+    "observations": [
+      {
+        "quote": "Rapid strep test positive",
+        "name": "Rapid streptococcal antigen test",
+        "assertion": "present",
+        "value": null,
+        "comparator": null,
+        "unit": null,
+        "valueText": "positive",
+        "parts": []
+      },
+      {
+        "quote": "Urine pregnancy test negative",
+        "name": "Urine pregnancy test",
+        "assertion": "present",
+        "value": null,
+        "comparator": null,
+        "unit": null,
+        "valueText": "negative",
+        "parts": []
+      },
+      {
+        "quote": "CRP <5 mg/L",
+        "name": "C-reactive protein",
+        "assertion": "present",
+        "value": 5,
+        "comparator": "<",
+        "unit": "mg/L",
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "Troponin T < 0.014 ng/mL",
+        "name": "Troponin T",
+        "assertion": "present",
+        "value": 0.014,
+        "comparator": "<",
+        "unit": "ng/mL",
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "eGFR >60 mL/min",
+        "name": "Estimated glomerular filtration rate",
+        "assertion": "present",
+        "value": 60,
+        "comparator": ">",
+        "unit": "mL/min",
+        "valueText": null,
+        "parts": []
+      }
+    ],
+    "medications": []
+  }
+}

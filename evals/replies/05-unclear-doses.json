@@ -1,0 +1,65 @@
+{
+  "model": "claude-sonnet-5-6",
+  "note": "Hypertension. Takes a small dose of amlodipine every morning.\nIbuprofen 200-400 mg every 6 hours as needed.\nFurosemide, one tablet, strength unknown.\nStarted on prednisone, dose to be confirmed by the pharmacy.",
+  "facts": {
+    "conditions": [
+      {
+        "quote": "Hypertension",
+        "name": "Hypertension",
+        "assertion": "present",
+        "clinicalStatus": null
+      }
+    ],
+    "observations": [],
+    "medications": [
+      {
+        "quote": "Takes a small dose of amlodipine every morning",
+        "name": "amlodipine",
+        "assertion": "present",
+        "mention": "already_taking",
+        "dosageText": "a small dose of amlodipine every morning",
+        "doseValue": null,
+        "doseUnit": null,
+        "route": null,
+        "frequency": "every morning",
+        "asNeeded": false
+      },
+      {
+        "quote": "Ibuprofen 200-400 mg every 6 hours as needed",
+        "name": "ibuprofen",
+        "assertion": "present",
+        "mention": "already_taking",
+        "dosageText": "200-400 mg every 6 hours as needed",
+        "doseValue": null,
+        "doseUnit": "mg",
+        "route": null,
+        "frequency": "every 6 hours",
+        "asNeeded": true
+      },
+      {
+        "quote": "Furosemide, one tablet, strength unknown",
+        "name": "furosemide",
+        "assertion": "present",
+        "mention": "already_taking",
+        "dosageText": "one tablet, strength unknown",
+        "doseValue": 1,
+        "doseUnit": "tablet",
+        "route": null,
+        "frequency": null,
+        "asNeeded": false
+      },
+      {
+        "quote": "Started on prednisone, dose to be confirmed by the pharmacy",
+        "name": "prednisone",
+        "assertion": "present",
+        "mention": "prescribed",
+        "dosageText": "dose to be confirmed by the pharmacy",
+        "doseValue": null,
+        "doseUnit": null,
+        "route": null,
+        "frequency": null,
+        "asNeeded": false
+      }
+    ]
+  }
+}

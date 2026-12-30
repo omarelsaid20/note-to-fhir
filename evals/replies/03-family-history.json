@@ -1,0 +1,70 @@
+{
+  "model": "claude-sonnet-5-6",
+  "note": "Annual check. Father had a heart attack at 52. Mother has type 2 diabetes. Sister: breast cancer. Brother takes insulin.\nPatient has hypothyroidism. Takes levothyroxine 75 mcg daily.\nTSH 2.1 mIU/L.",
+  "facts": {
+    "conditions": [
+      {
+        "quote": "Father had a heart attack at 52.",
+        "name": "Heart attack",
+        "assertion": "family_history",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "Mother has type 2 diabetes.",
+        "name": "Type 2 diabetes",
+        "assertion": "family_history",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "Sister: breast cancer.",
+        "name": "Breast cancer",
+        "assertion": "family_history",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "Patient has hypothyroidism.",
+        "name": "Hypothyroidism",
+        "assertion": "present",
+        "clinicalStatus": null
+      }
+    ],
+    "observations": [
+      {
+        "quote": "TSH 2.1 mIU/L",
+        "name": "Thyroid stimulating hormone",
+        "assertion": "present",
+        "value": 2.1,
+        "comparator": null,
+        "unit": "mIU/L",
+        "valueText": null,
+        "parts": []
+      }
+    ],
+    "medications": [
+      {
+        "quote": "Brother takes insulin.",
+        "name": "Insulin",
+        "assertion": "family_history",
+        "mention": "already_taking",
+        "dosageText": null,
+        "doseValue": null,
+        "doseUnit": null,
+        "route": null,
+        "frequency": null,
+        "asNeeded": false
+      },
+      {
+        "quote": "Takes levothyroxine 75 mcg daily.",
+        "name": "Levothyroxine",
+        "assertion": "present",
+        "mention": "already_taking",
+        "dosageText": "75 mcg daily",
+        "doseValue": 75,
+        "doseUnit": "mcg",
+        "route": null,
+        "frequency": "daily",
+        "asNeeded": false
+      }
+    ]
+  }
+}

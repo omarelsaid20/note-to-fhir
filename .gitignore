@@ -1,0 +1,9 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+coverage/
+
+# Secrets: only the empty template is allowed in git
+.env*
+!.env.example

@@ -1,0 +1,70 @@
+{
+  "model": "claude-sonnet-5-6",
+  "note": "Here with a cough for 3 days. No fever, no chills. Denies chest pain or shortness of breath.\nNo history of diabetes. Does not take warfarin.\nTemp 36.8 °C.",
+  "facts": {
+    "conditions": [
+      {
+        "quote": "cough for 3 days",
+        "name": "Cough",
+        "assertion": "present",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "No fever",
+        "name": "Fever",
+        "assertion": "negated",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "no chills",
+        "name": "Chills",
+        "assertion": "negated",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "Denies chest pain",
+        "name": "Chest pain",
+        "assertion": "negated",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "Denies chest pain or shortness of breath",
+        "name": "Shortness of breath",
+        "assertion": "negated",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "No history of diabetes",
+        "name": "Diabetes",
+        "assertion": "negated",
+        "clinicalStatus": null
+      }
+    ],
+    "observations": [
+      {
+        "quote": "Temp 36.8 °C",
+        "name": "Body temperature",
+        "assertion": "present",
+        "value": 36.8,
+        "comparator": null,
+        "unit": "°C",
+        "valueText": null,
+        "parts": []
+      }
+    ],
+    "medications": [
+      {
+        "quote": "Does not take warfarin",
+        "name": "Warfarin",
+        "assertion": "negated",
+        "mention": "unclear",
+        "dosageText": null,
+        "doseValue": null,
+        "doseUnit": null,
+        "route": null,
+        "frequency": null,
+        "asNeeded": false
+      }
+    ]
+  }
+}

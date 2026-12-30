@@ -1,0 +1,134 @@
+{
+  "model": "claude-sonnet-5-6",
+  "note": "72M w/ COPD, CHF, AFib. Hx of MI 2015. SOB on exertion. No edema.\nRR 22, O2 sat 91% RA, HR 88 irreg. Wt 84.5 kg. BNP 640 pg/mL.\nMeds: apixaban 5 mg BID, furosemide 40 mg PO QAM, tiotropium 18 mcg inh daily.",
+  "facts": {
+    "conditions": [
+      {
+        "quote": "COPD",
+        "name": "Chronic obstructive pulmonary disease",
+        "assertion": "present",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "CHF",
+        "name": "Congestive heart failure",
+        "assertion": "present",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "AFib",
+        "name": "Atrial fibrillation",
+        "assertion": "present",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "Hx of MI 2015",
+        "name": "Myocardial infarction",
+        "assertion": "present",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "SOB on exertion",
+        "name": "Shortness of breath on exertion",
+        "assertion": "present",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "No edema",
+        "name": "Edema",
+        "assertion": "negated",
+        "clinicalStatus": null
+      }
+    ],
+    "observations": [
+      {
+        "quote": "RR 22",
+        "name": "Respiratory rate",
+        "assertion": "present",
+        "value": 22,
+        "comparator": null,
+        "unit": null,
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "O2 sat 91% RA",
+        "name": "Oxygen saturation on room air",
+        "assertion": "present",
+        "value": 91,
+        "comparator": null,
+        "unit": "%",
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "HR 88 irreg",
+        "name": "Heart rate",
+        "assertion": "present",
+        "value": 88,
+        "comparator": null,
+        "unit": null,
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "Wt 84.5 kg",
+        "name": "Body weight",
+        "assertion": "present",
+        "value": 84.5,
+        "comparator": null,
+        "unit": "kg",
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "BNP 640 pg/mL",
+        "name": "B-type natriuretic peptide",
+        "assertion": "present",
+        "value": 640,
+        "comparator": null,
+        "unit": "pg/mL",
+        "valueText": null,
+        "parts": []
+      }
+    ],
+    "medications": [
+      {
+        "quote": "apixaban 5 mg BID",
+        "name": "apixaban",
+        "assertion": "present",
+        "mention": "already_taking",
+        "dosageText": "5 mg BID",
+        "doseValue": 5,
+        "doseUnit": "mg",
+        "route": null,
+        "frequency": "BID",
+        "asNeeded": false
+      },
+      {
+        "quote": "furosemide 40 mg PO QAM",
+        "name": "furosemide",
+        "assertion": "present",
+        "mention": "already_taking",
+        "dosageText": "40 mg PO QAM",
+        "doseValue": 40,
+        "doseUnit": "mg",
+        "route": "PO",
+        "frequency": "QAM",
+        "asNeeded": false
+      },
+      {
+        "quote": "tiotropium 18 mcg inh daily",
+        "name": "tiotropium",
+        "assertion": "present",
+        "mention": "already_taking",
+        "dosageText": "18 mcg inh daily",
+        "doseValue": 18,
+        "doseUnit": "mcg",
+        "route": "inh",
+        "frequency": "daily",
+        "asNeeded": false
+      }
+    ]
+  }
+}

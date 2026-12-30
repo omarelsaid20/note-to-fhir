@@ -1,0 +1,144 @@
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#f4f5f2, #15181a);
+  --surface: light-dark(#ffffff, #1e2224);
+  --ink: light-dark(#1d2529, #e6e9e8);
+  --muted: light-dark(#56626a, #a3adb2);
+  --line: light-dark(#d6dbd9, #363d40);
+  --control: light-dark(#87939a, #6d797f);
+  --accent: light-dark(#0b5c68, #6cc3cf);
+  --on-accent: light-dark(#ffffff, #0d1f22);
+  --quote: light-dark(#fdf0bf, #4a401b);
+  --quote-active: light-dark(#f6cf4f, #8a7116);
+  --error: light-dark(#a8261c, #ff9c90);
+  --hint: light-dark(#74500a, #e3bd6a);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding: 16px 0 120px;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+h1, h2, h3, p, ul, blockquote, fieldset {
+  margin: 0;
+}
+
+h1 { font-size: 24px; line-height: 1.25; font-weight: 600; }
+h2 { font-size: 18px; font-weight: 600; }
+h3 { font-size: 16px; font-weight: 600; }
+
+a { color: var(--accent); }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  min-height: 40px;
+  padding: 6px 14px;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--ink); }
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+button.primary { border-color: var(--accent); background: var(--accent); color: var(--on-accent); font-weight: 600; }
+
+input:not([type='checkbox']), select, textarea {
+  width: 100%;
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+}
+[aria-invalid='true'] { border-color: var(--error) !important; }
+
+/* Fields */
+.field { flex: 1 1 200px; min-width: 0; }
+.field.narrow { flex: 1 1 96px; }
+.field label { display: block; margin-bottom: 4px; font-size: 14px; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
+.hint, .error { margin-top: 4px; font-size: 14px; line-height: 1.4; }
+.hint { color: var(--hint); }
+.error { color: var(--error); }
+.check { display: flex; gap: 8px; align-items: center; min-height: 24px; }
+.check input { width: 18px; height: 18px; margin: 0; }
+fieldset { min-width: 0; padding: 0; border: 0; }
+legend { padding: 0; font-weight: 600; font-size: 14px; }
+fieldset .row + .row { margin-top: 8px; }
+
+/* Start page */
+.start { max-width: 760px; margin: 0 auto; padding: 40px 16px 24px; }
+.start form { display: grid; gap: 20px; margin-top: 24px; }
+.start button { justify-self: start; }
+
+/* Review page */
+.review { max-width: 1320px; margin: 0 auto; padding: 24px 16px; }
+.review > header { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-bottom: 24px; }
+.review > header button { margin-left: auto; }
+.columns { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 32px; align-items: start; }
+
+.note { position: sticky; top: 16px; max-height: calc(100vh - 128px); overflow: auto; display: grid; gap: 12px; padding: 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.note-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.75; }
+.note-text a { padding: 2px 0; border-radius: 2px; background: var(--quote); color: inherit; text-decoration: none; }
+.note-text a[data-active], .note-text a:hover { background: var(--quote-active); }
+.note h2:not(:first-child) { margin-top: 12px; }
+.note ul { display: grid; gap: 12px; padding: 0; list-style: none; font-size: 14px; }
+.note li > * { display: block; }
+.note li span { color: var(--muted); }
+
+.drafts, .drafts section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.drafts { gap: 32px; }
+.group-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; justify-content: space-between; }
+.group-head .field { flex: 0 1 260px; }
+
+.card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.card[data-active] { border-color: var(--control); }
+.card > header { display: flex; gap: 12px; align-items: center; }
+.card h3 { margin-right: auto; overflow-wrap: anywhere; }
+.card blockquote { margin-top: -12px; color: var(--muted); overflow-wrap: anywhere; }
+.card:not([data-decision='pending']) { padding-block: 12px; }
+.card[data-decision='rejected'] h3 { color: var(--muted); text-decoration: line-through; }
+.decision { font-size: 14px; }
+.card[data-decision='approved'] .decision, .card[data-decision='saved'] .decision { color: var(--accent); font-weight: 600; }
+.actions { display: flex; gap: 8px; align-items: center; }
+.code { flex: 1 1 240px; min-width: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.code:has(.field) { align-items: end; }
+.row > .field + .code { padding-top: 25px; }
+.row > .field + .code:has(.field) { padding-top: 0; }
+.code p { flex: 1 1 160px; margin: 0; font-size: 14px; }
+summary { width: fit-content; cursor: pointer; font-size: 14px; }
+pre { max-height: 320px; margin: 8px 0 0; padding: 12px; overflow: auto; border-radius: 6px; background: var(--page); font-size: 13px; }
+
+.save-bar { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: end; margin-top: 32px; padding: 12px 20px; border: 1px solid var(--line); border-radius: 8px 8px 0 0; background: var(--surface); }
+.save-bar [role='status'] { flex: 1 1 240px; align-self: center; }
+.save-bar [role='status'] a { margin-right: 12px; }
+.save-bar .field { flex: 0 1 240px; }
+.save-bar .error { flex: 1 1 100%; order: -1; margin: 0; }
+
+footer { max-width: 1320px; margin: 0 auto; padding: 24px 16px; color: var(--muted); font-size: 13px; }
+
+@media (max-width: 860px) {
+  .columns { grid-template-columns: minmax(0, 1fr); }
+  .note { position: static; max-height: none; }
+  .save-bar { position: static; border-radius: 8px; }
+  .row > .field + .code { padding-top: 0; }
+}

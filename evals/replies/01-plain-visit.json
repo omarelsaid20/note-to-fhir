@@ -1,0 +1,91 @@
+{
+  "model": "claude-sonnet-5-6",
+  "note": "Follow-up visit. Asthma. Allergic rhinitis, currently active.\nBP 124/78 mmHg, HR 72 bpm, SpO2 98 %.\nStart cetirizine 10 mg by mouth once daily. Refill montelukast 10 mg by mouth every evening.",
+  "facts": {
+    "conditions": [
+      {
+        "quote": "Asthma",
+        "name": "Asthma",
+        "assertion": "present",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "Allergic rhinitis, currently active",
+        "name": "Allergic rhinitis",
+        "assertion": "present",
+        "clinicalStatus": "active"
+      }
+    ],
+    "observations": [
+      {
+        "quote": "BP 124/78 mmHg",
+        "name": "Blood pressure",
+        "assertion": "present",
+        "value": null,
+        "comparator": null,
+        "unit": "mmHg",
+        "valueText": null,
+        "parts": [
+          {
+            "name": "Systolic blood pressure",
+            "value": 124,
+            "comparator": null,
+            "unit": "mmHg"
+          },
+          {
+            "name": "Diastolic blood pressure",
+            "value": 78,
+            "comparator": null,
+            "unit": "mmHg"
+          }
+        ]
+      },
+      {
+        "quote": "HR 72 bpm",
+        "name": "Heart rate",
+        "assertion": "present",
+        "value": 72,
+        "comparator": null,
+        "unit": "bpm",
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "SpO2 98 %",
+        "name": "Oxygen saturation",
+        "assertion": "present",
+        "value": 98,
+        "comparator": null,
+        "unit": "%",
+        "valueText": null,
+        "parts": []
+      }
+    ],
+    "medications": [
+      {
+        "quote": "Start cetirizine 10 mg by mouth once daily",
+        "name": "cetirizine",
+        "assertion": "present",
+        "mention": "prescribed",
+        "dosageText": "10 mg by mouth once daily",
+        "doseValue": 10,
+        "doseUnit": "mg",
+        "route": "by mouth",
+        "frequency": "once daily",
+        "asNeeded": false
+      },
+      {
+        "quote": "Refill montelukast 10 mg by mouth every evening",
+        "name": "montelukast",
+        "assertion": "present",
+        "mention": "prescribed",
+        "dosageText": "10 mg by mouth every evening",
+        "doseValue": 10,
+        "doseUnit": "mg",
+        "route": "by mouth",
+        "frequency": "every evening",
+        "asNeeded": false
+      }
+    ]
+  }
+}

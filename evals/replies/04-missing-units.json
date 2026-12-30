@@ -1,0 +1,70 @@
+{
+  "model": "claude-sonnet-5-6",
+  "note": "Routine labs and measurements.\nWeight 72. Height 168 cm. Temp 38.2.\nGlucose 110. Creatinine 1.1 mg/dL. Potassium 4.5.",
+  "facts": {
+    "conditions": [],
+    "observations": [
+      {
+        "quote": "Weight 72",
+        "name": "Body weight",
+        "assertion": "present",
+        "value": 72,
+        "comparator": null,
+        "unit": null,
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "Height 168 cm",
+        "name": "Body height",
+        "assertion": "present",
+        "value": 168,
+        "comparator": null,
+        "unit": "cm",
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "Temp 38.2",
+        "name": "Body temperature",
+        "assertion": "present",
+        "value": 38.2,
+        "comparator": null,
+        "unit": null,
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "Glucose 110",
+        "name": "Glucose",
+        "assertion": "present",
+        "value": 110,
+        "comparator": null,
+        "unit": null,
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "Creatinine 1.1 mg/dL",
+        "name": "Creatinine",
+        "assertion": "present",
+        "value": 1.1,
+        "comparator": null,
+        "unit": "mg/dL",
+        "valueText": null,
+        "parts": []
+      },
+      {
+        "quote": "Potassium 4.5",
+        "name": "Potassium",
+        "assertion": "present",
+        "value": 4.5,
+        "comparator": null,
+        "unit": null,
+        "valueText": null,
+        "parts": []
+      }
+    ],
+    "medications": []
+  }
+}

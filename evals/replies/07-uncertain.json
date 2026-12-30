@@ -1,0 +1,52 @@
+{
+  "model": "claude-sonnet-5-6",
+  "note": "Right lower abdominal pain. Possible appendicitis, to be ruled out. Suspected urinary tract infection.\nWBC 13.2 x10^9/L.\nWill consider nitrofurantoin 100 mg twice daily if the urine culture is positive.",
+  "facts": {
+    "conditions": [
+      {
+        "quote": "Right lower abdominal pain",
+        "name": "Right lower abdominal pain",
+        "assertion": "present",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "Possible appendicitis, to be ruled out",
+        "name": "Appendicitis",
+        "assertion": "uncertain",
+        "clinicalStatus": null
+      },
+      {
+        "quote": "Suspected urinary tract infection",
+        "name": "Urinary tract infection",
+        "assertion": "uncertain",
+        "clinicalStatus": null
+      }
+    ],
+    "observations": [
+      {
+        "quote": "WBC 13.2 x10^9/L",
+        "name": "White blood cell count",
+        "assertion": "present",
+        "value": 13.2,
+        "comparator": null,
+        "unit": "x10^9/L",
+        "valueText": null,
+        "parts": []
+      }
+    ],
+    "medications": [
+      {
+        "quote": "Will consider nitrofurantoin 100 mg twice daily if the urine culture is positive",
+        "name": "Nitrofurantoin",
+        "assertion": "uncertain",
+        "mention": "unclear",
+        "dosageText": "100 mg twice daily",
+        "doseValue": 100,
+        "doseUnit": "mg",
+        "route": null,
+        "frequency": "twice daily",
+        "asNeeded": false
+      }
+    ]
+  }
+}
